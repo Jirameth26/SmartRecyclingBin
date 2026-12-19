@@ -1,8 +1,22 @@
 # ♻️ Smart Recycling Bin
 
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://smartrecyclingbin.streamlit.app/)
+[![Presentation PDF](https://img.shields.io/badge/📄%20Presentation-PDF-1F7A43?style=for-the-badge)](docs/Smart_Recycling_Bin_Presentation_EN.pdf)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](runtime.txt)
+
 An AI-powered real-time recyclable waste classification web application built with **TensorFlow/Keras (MobileNetV2)**, **OpenCV**, **Streamlit**, and **WebRTC (`streamlit-webrtc`)**.
 
 The system uses a live webcam feed to classify objects into **3 classes** (`recyclable`, `non_recyclable`, and `other`) and simulates an automatic smart recycling bin that opens its lid **only** when recyclable waste is detected with high confidence—preventing contamination from general waste and false triggers from hands or empty backgrounds.
+
+---
+
+## 🌐 Live Demo
+
+Try the web app directly in your browser (no installation required):
+
+👉 **https://smartrecyclingbin.streamlit.app/**
+
+> Click **START** under the **CAMERA** panel, allow webcam access, and hold a recyclable or non-recyclable item in front of the camera to see the bin lid and status lights respond in real time.
 
 ---
 
