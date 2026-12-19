@@ -159,8 +159,8 @@ SmartRecyclingBin/
 
 ## 👥 Team
 
-- **Panjapol Suwanarangsee** (`116710905063-9`)
-- **Jirameth Juikumjorn** (`116710905070-4`)
-- **Sarawut Promkhot** (`116710905071-2`)
+- **Panjapol Suwanarangsee** 
+- **Jirameth Juikumjorn** 
+- **Sarawut Promkhot** 
 
-**Instructor:** Yamin Thwe · Course `09132302` (Semester 2569)
+**Instructor:** Yamin Thwe 
